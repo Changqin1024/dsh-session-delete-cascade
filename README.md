@@ -58,8 +58,7 @@ CLI：`dsh plugin --profile <profile> remove dsh-session-delete-cascade`。
 
 ### 版本说明
 
-`engines.dsh` 声明为 `>=0.2.0-rc.2`。本插件用到的
-`ctx.connection.fetch.register` 在 DSH `0.2.0-rc.2` 上验证通过。
+`engines.dsh` 声明为 `>=0.2.1-rc.2`，已在 DSH `0.2.1-rc.2` 到 `0.3.0-rc.2` 上验证通过。
 
 ## 删除范围
 
