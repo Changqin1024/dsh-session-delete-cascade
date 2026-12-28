@@ -1,8 +1,8 @@
 {
   "name": "dsh-session-delete-cascade",
-  "version": "1.2.3",
+  "version": "1.3.0",
   "type": "module",
-  "description": "DeepSeek Harness plugin: delete a session from the sidebar and cascade the delete through its subagent lineage — durable log, cached projections, search-index rows and workspace accounting.",
+  "description": "DeepSeek Harness plugin: delete a session from the sidebar and cascade the delete through its subagent and side-conversation lineage — durable log, cached projections, search-index rows and workspace accounting.",
   "keywords": [
     "deepseek-harness",
     "dsh",
@@ -13,6 +13,7 @@
     "delete",
     "cascade",
     "subagent",
+    "side-conversation",
     "cleanup"
   ],
   "license": "MIT",
@@ -34,7 +35,7 @@
   },
   "meta": {
     "title": "删除会话（级联）/ Delete session (cascade)",
-    "description": "在侧栏会话菜单中添加「删除会话」，连同子代理子孙一起删除。"
+    "description": "在侧栏会话菜单中添加「删除会话」，连同子代理与侧边对话后代一起删除。"
   },
   "icon": "./icon.svg",
   "exports": {
